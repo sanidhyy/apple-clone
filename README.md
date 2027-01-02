@@ -136,7 +136,7 @@ Useful resources and dependencies that are used in Apple Clone.
 - [@vitejs/plugin-react](https://www.npmjs.com/package/@vitejs/plugin-react): ^6.4.0
 - [autoprefixer](https://www.npmjs.com/package/autoprefixer): ^10.6.2
 - [eslint](https://www.npmjs.com/package/eslint): ^10.15.0
-- [eslint-config-prettier](https://www.npmjs.com/package/eslint-config-prettier): ^10.1.8
+- [eslint-config-prettier](https://www.npmjs.com/package/eslint-config-prettier): ^10.2.0
 - [eslint-config-standard](https://www.npmjs.com/package/eslint-config-standard): ^17.1.0
 - [eslint-plugin-import](https://www.npmjs.com/package/eslint-plugin-import): ^2.32.0
 - [eslint-plugin-react](https://www.npmjs.com/package/eslint-plugin-react): ^7.37.5
